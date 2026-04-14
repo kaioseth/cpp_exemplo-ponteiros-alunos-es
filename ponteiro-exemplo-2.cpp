@@ -20,7 +20,7 @@ int main() {
     int numero = 10;
 
     cout << "Valor inicial: " << numero << endl << endl;
-    cout << "Endereço de memória onde está o número:: " << &numero << endl << endl;
+    cout << "Endereço de memória onde está o número: " << &numero << endl << endl;
 
     parametroPorValor(numero);
     cout << "Pós chamada parametroPorValor [Função main]: " << numero << endl << endl;
